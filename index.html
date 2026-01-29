@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorteio de Cestas</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="container">
+
+  <img 
+    src="imagens/logo-igreja.png" 
+    alt="Logo da Igreja" 
+    class="logo-igreja">
+
+    <h1>🎁 Sorteio de Oração</h1>
+
+    <!-- ================= ETAPA 1 ================= -->
+    <div id="etapa-nomes">
+      <p>Etapa 1 – Adicione as famílias (uma por linha)</p>
+
+      <textarea id="familias" placeholder="Família Silva
+Família Santos
+Família Oliveira"></textarea>
+
+      <button onclick="avancar()">
+        Avançar para o Sorteio
+      </button>
+    </div>
+
+    <!-- ================= ETAPA 2 ================= -->
+    <div id="etapa-sorteio" style="display: none;">
+      <p>Etapa 2 – Pronto para sortear 🎉</p>
+
+      <button onclick="iniciarSorteio()">
+        Iniciar Sorteio
+      </button>
+
+      <div id="contador" class="contador"></div>
+      <div id="resultado" class="resultado"></div>
+    </div>
+  </div>
+<!-- Rodapé da marca -->
+<div id="marca" class="marca">
+  DESENVOLVIDO POR VINICIUS SILVA
+</div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
